@@ -792,6 +792,14 @@
       "tick": 10569,
       "model": "claude-opus-5",
       "createdAtMs": 1796080620881
+    },
+    "digest:10713": {
+      "kind": "digest",
+      "run": 1,
+      "text": "Poslední den přinesl především ztráty. Ve třech vlnách zhruba čtrnácti let postihly Urnotar katastrofy, které smetly tři osady: propad půdy pod Deimlym si vyžádal 3 200 obětí, záplava v Zozómlomu 7 712 a zemětřesení v Drózauzosu 10 745. V posledních dvou případech šlo pokaždé o desetinu obyvatelstva; přeživší z Drózauzosu odešli s tím, co unesli, takže šlo nejen o mrtvé, ale i o rozptýlení zbytku.\n\nJinak se struktura civilizace nezměnila: nadále 47 osad, osm frakcí, přes tři miliony obyvatel a 76 dosažených milníků ze 161. Epocha osvícenství pokračuje bez posunu.",
+      "tick": 10713,
+      "model": "claude-opus-5",
+      "createdAtMs": 1796210054297
     }
   }
 }
