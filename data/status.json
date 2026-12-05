@@ -1,14 +1,14 @@
 {
-  "updatedAtMs": 1796406701525,
-  "globalTick": 10932,
-  "nextTickAtMs": 1796407539494,
+  "updatedAtMs": 1796431756858,
+  "globalTick": 10959,
+  "nextTickAtMs": 1796431839494,
   "run": 1,
   "planet": "Urnotar",
   "epoch": 7,
   "epochName": "Osvícenství",
-  "year": 2707090.800000073,
+  "year": 2707098.900000068,
   "foundingYear": 2436000,
-  "population": 2858603.3986840737,
+  "population": 2973299.786901495,
   "milestonesUnlocked": 76,
   "milestonesTotal": 161,
   "factions": 8,
@@ -18,5 +18,5 @@
   "predictionsPending": 1,
   "predictionsResolved": 144,
   "brier": 0.1617236111111111,
-  "headline": "tick 10932 · civilizace 1 na Urnotar · Osvícenství · rok 271 091 · 2 858 603 obyvatel"
+  "headline": "tick 10959 · civilizace 1 na Urnotar · Osvícenství · rok 271 099 · 2 973 300 obyvatel"
 }
